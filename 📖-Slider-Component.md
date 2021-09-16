@@ -31,6 +31,13 @@ The basic structure of the **Slider** component is:
 </Slider>
 ```
 
+The Slider can optionally contain the **ProgressBar** component, used to see the progress in your slider.
+The ProgressBar accepts one property: _isProgressBarVertical_, changing the scrolling and the styling of the component (false by default).
+
+```js
+<ProgressBar isProgressBarVertical={isProgressBarVertical} />
+```
+
 ## 📁 SlidesContainer
 This component contains all of our **Slides**.
 
