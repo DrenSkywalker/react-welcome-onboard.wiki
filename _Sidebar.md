@@ -7,3 +7,7 @@
   * [🔗 The Hook](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences#-the-hook)
   * [🔘 The Buttons](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences#-the-buttons)
 
+- [🔗 Slider-Hook](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🔗-Slider-Hook)
+  - [⌨️ Arguments](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🔗-Slider-Hook#%EF%B8%8F-arguments)
+  - [📃 Returned Properties](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🔗-Slider-Hook#-returned-properties)
+
