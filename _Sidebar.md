@@ -1,3 +1,3 @@
-- [💺 Home](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/💺Home)
-  - [⚙️ Installation](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/💺Home#%EF%B8%8F-installation)
-  - [✈️ Using Welcome Onboard](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/💺Home#%EF%B8%8F-using-welcome-onboard)
+- [💺 Home](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/)
+  - [⚙️ Installation](https://github.com/DrenSkywalker/react-welcome-onboard/wiki#%EF%B8%8F-installation)
+  - [✈️ Using Welcome Onboard](https://github.com/DrenSkywalker/react-welcome-onboard/wiki#%EF%B8%8F-using-welcome-onboard)
