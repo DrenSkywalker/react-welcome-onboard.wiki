@@ -15,5 +15,8 @@
   * [🔗 The Hook](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences#-the-hook)
   * [🔘 The Buttons](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences#-the-buttons)
 
+- [🌈 Customization](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🌈-Customization)
+
+
 
 
