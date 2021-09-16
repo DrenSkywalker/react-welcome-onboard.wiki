@@ -6,10 +6,14 @@
   * [⌨️ Arguments](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🔗-Slider-Hook#%EF%B8%8F-arguments)
   * [📃 Returned Properties](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🔗-Slider-Hook#-returned-properties)
 
+- [📖 Slider Component](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/📖-Slider-Component)
+  - [📚 The Main Structure](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/📖-Slider-Component#-the-main-structure)
+  - [📁 SlidesContainer](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/📖-Slider-Component#-slidescontainer)
+  - [📖 SliderPagination](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/📖-Slider-Component#-sliderpagination)
 
-- [🏷 Preferences](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences)
-  - [🔗 The Hook](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences#-the-hook)
-  - [🔘 The Buttons](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences#-the-buttons)
+* [🏷 Preferences](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences)
+  * [🔗 The Hook](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences#-the-hook)
+  * [🔘 The Buttons](https://github.com/DrenSkywalker/react-welcome-onboard/wiki/🏷-Preferences#-the-buttons)
 
 
 
