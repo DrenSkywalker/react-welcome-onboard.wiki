@@ -1,6 +1,6 @@
 **Welcome Onboard** comes with a **usePreferences** hook, used to handle the user preferences and a Preferences component used to print the preferences buttons.
 
-## The Hook
+## 🔗 The Hook
 To use the **usePreferences** hook just init it like this:
 
 ```js
@@ -19,7 +19,7 @@ const { preferencesList, setPreference } = usePreferences([
 
 Users can use the _preferenceList_ variable to check if a preference is selected or not: it returns the preferences array.
 
-## The Buttons
+## 🔘 The Buttons
 You can place the preferences buttons inside your slide of choice by using:
 
 ```js
